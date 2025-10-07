@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Halaman Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      text-align: center;
+    }
+
+    .box {
+      border: 1px solid #000;
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    header, nav, footer {
+      border: 1px solid #000;
+      padding: 15px;
+    }
+
+    header {
+      font-weight: bold;
+      background-color: #f8f8f8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      border-top: none;
+      border-bottom: none;
+      padding: 10px 0;
+      background-color: #fff;
+      font-weight: bold;
+    }
+
+    /* Link terlihat seperti teks biasa */
+    nav a {
+      text-decoration: none;
+      color: black;
+      cursor: pointer;
+    }
+
+    /* Saat diarahkan kursor, tampil sedikit efek underline */
+    nav a:hover {
+      text-decoration: underline;
+      color: blue;
+    }
+
+    .main {
+      display: flex;
+      text-align: center;
+      height: 200px;
+    }
+
+    .main > div {
+      flex: 1;
+      border: 1px solid #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .populer {
+      background-color: red;
+      color: white;
+    }
+
+    .konten {
+      background-color: yellow;
+      color: black;
+    }
+
+    .iklan {
+      background-color: blue;
+      color: white;
+    }
+
+    footer {
+      border-top: none;
+      font-weight: bold;
+      padding: 15px;
+      background-color: #f8f8f8;
+    }
+
+    figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <header>Header</header>
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Produk</a>
+      <a href="#">Member</a>
+      <a href="#">Login</a>
+    </nav>
+    <div class="main">
+      <div class="populer">Populer</div>
+      <div class="konten">Konten Dinamis</div>
+      <div class="iklan">Iklan</div>
+    </div>
+    <footer>Footer</footer>
+  </div>
+  <figcaption>Gambar 1 Layout HTML halaman profile</figcaption>
+</body>
+</html>
